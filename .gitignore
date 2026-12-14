@@ -1,0 +1,37 @@
+# General
+.env
+.env.*
+!.env.example
+.DS_Store
+a.env copy
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Node (Frontend)
+node_modules/
+dist/
+build/
+test-results/
+playwright-report/
+npm-debug.log
+yarn-error.log
+yarn-debug.log*
+
+# Java / Maven (Backend)
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Supabase
+supabase/.temp/

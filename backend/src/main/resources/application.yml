@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/flashbite?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
+    username: ${DB_USER:flashbite_user}
+    password: ${DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 1
+      connection-timeout: 20000
+      max-lifetime: 1800000
+      keepalive-time: 120000
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    database-platform: org.hibernate.dialect.MySQLDialect
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: false
+
+server:
+  port: ${PORT:8080}   # hosts like Railway/Render inject PORT; defaults to 8080 locally
+
+jwt:
+  secret: ${JWT_SECRET:2b44b0bce6fb4b73b22b3149df3324074218080f339f40c7490022421b1b1120}
+  expiration: 86400000
